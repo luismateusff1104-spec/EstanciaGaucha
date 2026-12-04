@@ -10,15 +10,15 @@ require_once __DIR__ . '/helpers.php';
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, 
     initial-scale=1" />
-    <link rel="icon" type="image/png" href="./img/logo-menorBranco.png" />
+    <link rel="icon" type="image/png" href="/assets/img/logo-menorBranco.png" />
     
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" type="text/css"
         href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Roboto:wght@400;700&display=swap" />
-    <link rel="stylesheet" type="text/css" href="./css/reset.css" />
-    <link rel="stylesheet" type="text/css" href="./css/estilo.css" />
-    <link rel="stylesheet" type="text/css" href="./css/layout.css" />
+    <link rel="stylesheet" type="text/css" href="/css/reset.css" />
+    <link rel="stylesheet" type="text/css" href="/css/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="/css/layout.css" />
 </head>
 
 <body>
@@ -29,7 +29,7 @@ require_once __DIR__ . '/helpers.php';
                 <div id="cabecalhoEsq"><!-- Inicio div cabecalhoEsq-->
                     <p class="p1">
                         <a href="./index.php">
-                            <img id="logoEstancia" src="./img/logo-escura.png" alt="Logomarca Estância Gaúcha"
+                            <img id="logoEstancia" src="/img/logo-escura.png" alt="Logomarca Estância Gaúcha"
                                 title="Estância Gaúcha" />
                         </a>
                     </p>
@@ -43,8 +43,8 @@ require_once __DIR__ . '/helpers.php';
                 </div><!-- Fim div cabecalhoMeio-->
                 <div id="cabecalhoDir"><!-- Inicio div cabecalhoDir-->
                     <p id="pLinksDir">
-                        <a href="./pages/conta.html" class="linkContaTxt">Minha conta</a><br />
-                        <a href="./pages/carrinho.html">Carrinho (<span id="contadorCarrinho">0</span>)</a>
+                        <a href="/pages/conta.html" class="linkContaTxt">Minha conta</a><br />
+                        <a href="/pages/carrinho.html">Carrinho (<span id="contadorCarrinho">0</span>)</a>
                     </p>
                 </div><!-- Fim div cabecalhoDir-->
             </section>
